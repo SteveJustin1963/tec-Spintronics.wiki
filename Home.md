@@ -30,7 +30,8 @@ One of the most common applications of the FM-NM interface is in spin-valve devi
 
 Overall, the FM-NM interface is an essential component in spintronics devices, allowing for the manipulation and detection of spin states in a variety of applications.
 
-## Giant magnetoresistance (GMR) is a phenomenon in which the resistance of a thin film of a magnetic material changes dramatically in response to an external magnetic field. GMR was first discovered in the late 1980s and was the subject of the 2007 Nobel Prize in Physics.
+## Giant magnetoresistance (GMR)
+ is a phenomenon in which the resistance of a thin film of a magnetic material changes dramatically in response to an external magnetic field. GMR was first discovered in the late 1980s and was the subject of the 2007 Nobel Prize in Physics.
 
 The basic principle behind GMR is based on the spin-dependent scattering of electrons in a thin magnetic film. When an external magnetic field is applied to the film, it causes the magnetic moments of the film to align, which in turn affects the spin-dependent scattering of electrons. This leads to a change in the resistance of the film, which can be measured as a function of the external magnetic field.
 
