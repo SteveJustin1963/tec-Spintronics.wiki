@@ -46,6 +46,13 @@ that are commonly available or have been reported in research. Please note that 
 
 1. Spin Valves: These devices consist of alternating ferromagnetic and non-magnetic layers and are commonly used in spintronics research. They can be relatively affordable and are available from various suppliers.
 
+- NVE Corporation: NVE Corporation is a leading manufacturer of spintronic devices, including spin valves and magnetic sensors. They offer a range of products based on their patented spintronic GMR (Giant Magnetoresistance) technology.
+
+- Crocus Technology: Crocus Technology is a company that specializes in the development and production of magnetic sensors and magnetic random-access memory (MRAM) devices. They offer spin valves and other spintronic components for various applications.
+
+- Spin Transfer Technologies (STT): Spin Transfer Technologies is a company focused on developing and commercializing spin-transfer torque magnetoresistive random-access memory (STT-MRAM) technology. They offer spin valves and other spintronic components for memory applications.
+
+
 2. Magnetic Tunnel Junctions (MTJs): MTJs are key components in magnetoresistive random-access memory (MRAM) technology. While the cost may vary, some low-cost MRAM options based on MTJs have been developed and commercialized in recent years.
 
 3. Spin-Transfer Torque Oscillators (STOs): STOs are devices that utilize the phenomenon of spin-transfer torque to generate microwave signals. They have potential applications in wireless communication and signal processing. Some low-cost STOs have been reported in research, but their commercial availability may be limited.
