@@ -41,4 +41,19 @@ GMR has also been used in other applications, including magnetic sensors and mag
 
 Overall, GMR is a fascinating phenomenon in spintronics that has led to numerous important applications in information storage and sensing.
 
+## list of low-cost spintronic devices 
+that are commonly available or have been reported in research. Please note that the availability and prices of these devices may vary. It's always best to check with electronics retailers or research institutions for the latest information. Here are a few examples:
+
+1. Spin Valves: These devices consist of alternating ferromagnetic and non-magnetic layers and are commonly used in spintronics research. They can be relatively affordable and are available from various suppliers.
+
+2. Magnetic Tunnel Junctions (MTJs): MTJs are key components in magnetoresistive random-access memory (MRAM) technology. While the cost may vary, some low-cost MRAM options based on MTJs have been developed and commercialized in recent years.
+
+3. Spin-Transfer Torque Oscillators (STOs): STOs are devices that utilize the phenomenon of spin-transfer torque to generate microwave signals. They have potential applications in wireless communication and signal processing. Some low-cost STOs have been reported in research, but their commercial availability may be limited.
+
+4. Spin Hall Effect Devices: Spin Hall effect devices are based on the spin-orbit interaction in certain materials and can be used to convert charge currents into spin currents. These devices have applications in spin-based logic and memory. While they are still in the research phase, there have been efforts to develop low-cost spin Hall effect devices.
+
+5. Spin Filters: Spin filters selectively transmit spins of a particular orientation while blocking others. They can be used in spin-based electronics and have potential applications in spin valves, spin transistors, and spin-polarized LEDs. Some research has focused on developing low-cost spin filters.
+
+It's important to note that the field of spintronics is rapidly evolving, and new devices and technologies are constantly being developed. Therefore, it's a good idea to stay updated with the latest research and commercial developments to find the most affordable spintronic devices available on the market.
+
 
